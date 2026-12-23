@@ -1,0 +1,17 @@
+[package]
+name = "OpenJDK 21"
+id = "openjdk-21"
+version = "21.0.13.1"
+architecture = "aarch64"
+platform = "android"
+environment = "termux"
+format = "deb"
+filename = "openjdk-21_21.0.13.1_aarch64.deb"
+description = "Java development kit and runtime."
+
+[package.integrity]
+algorithm = "sha256"
+hash = "2cfd61fab6bdc76bc78030199f4b339aa641afd1ff3f21122a7ca018446a7a83"
+
+[package.dependencies]
+manager = "dpkg"
