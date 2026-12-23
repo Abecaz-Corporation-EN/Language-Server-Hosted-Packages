@@ -1,0 +1,17 @@
+[package]
+name = "Clang"
+id = "clang"
+version = "21.1.8-3"
+architecture = "aarch64"
+platform = "android"
+environment = "termux"
+format = "deb"
+filename = "clang_21.1.8-3_aarch64.deb"
+description = "LLVM Clang compiler for C and C++ programming languages."
+
+[package.integrity]
+algorithm = "sha256"
+hash = "9fb565013b96ce10abd8f8f217aaebb48f72873f53acbf8886329bcea841a21c"
+
+[package.dependencies]
+manager = "dpkg"
