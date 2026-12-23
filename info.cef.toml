@@ -1,0 +1,18 @@
+[repository]
+name = "Language Server Hosted Packages"
+id = "language-server-hosted-packages"
+version = "2026.12"
+description = "Official hosted package repository for Language Server Package (LSP)."
+
+[repository.metadata]
+format = "TOML"
+package_format = "DEB"
+manager = "LSP"
+license = "MIT"
+
+[repository.compatibility]
+platforms = ["android", "linux", "windows"]
+architectures = ["aarch64", "arm64", "x86_64", "i686"]
+
+[repository.owner]
+organization = "Abecaz-Corporation-EN"
